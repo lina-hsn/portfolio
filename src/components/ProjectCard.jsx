@@ -1,10 +1,24 @@
+import { useState } from 'react';
 import './ProjectCard.css';
 
 const ProjectCard = ({ project }) => {
+  const [imageError, setImageError] = useState(false);
+  
+  const defaultImage = '/images/placeholder.jpg';
+  
+  const handleImageError = () => {
+    setImageError(true);
+  };
+  
   return (
     <div className="project-card">
       <div className="project-image">
-        <img src={project.image} alt={project.title} />
+        <img 
+          src={imageError ? defaultImage : project.image} 
+          alt={project.title}
+          onError={handleImageError}
+          loading="lazy"
+        />
       </div>
       <div className="project-content">
         <h3>{project.title}</h3>
@@ -14,14 +28,7 @@ const ProjectCard = ({ project }) => {
             <span key={index} className="tech-tag">{tech}</span>
           ))}
         </div>
-        <div className="project-links">
-          <a href={project.githubLink} target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a>
-          <a href={project.liveLink} target="_blank" rel="noopener noreferrer">
-            Voir le projet
-          </a>
-        </div>
+        {}
       </div>
     </div>
   );

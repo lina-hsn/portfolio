@@ -16,13 +16,13 @@ const Navbar = () => {
     <nav className="navbar">
       <div className="nav-container">
         <div className="logo" onClick={() => scrollToSection('hero')}>
-          Mon Portfolio
+          My Portfolio
         </div>
         
         <div className={`nav-links ${isOpen ? 'active' : ''}`}>
-          <button onClick={() => scrollToSection('hero')}>Accueil</button>
-          <button onClick={() => scrollToSection('about')}>À propos</button>
-          <button onClick={() => scrollToSection('projects')}>Projets</button>
+          <button onClick={() => scrollToSection('hero')}>Home</button>
+          <button onClick={() => scrollToSection('about')}>About</button>
+          <button onClick={() => scrollToSection('projects')}>Projects</button>
           <button onClick={() => scrollToSection('contact')}>Contact</button>
         </div>
         

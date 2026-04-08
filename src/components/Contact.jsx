@@ -4,7 +4,7 @@ const Contact = () => {
   return (
     <section className="contact">
       <div className="container">
-        <h2>Me contacter</h2>
+        <h2>Contact me</h2>
         <div className="contact-content">
           <div className="contact-info">
             <div className="contact-item">

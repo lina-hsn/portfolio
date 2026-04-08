@@ -4,18 +4,18 @@ const About = () => {
   return (
     <section className="about">
       <div className="container">
-        <h2>À propos de moi</h2>
+        <h2>About me </h2>
         <div className="about-content">
           <div className="about-text">
             <p>
-              Je suis développeur passionné par la création d'applications web 
-              innovantes et performantes. Avec [X] années d'expérience, j'ai 
-              travaillé sur divers projets allant du e-commerce aux applications 
-              d'entreprise.
+              I am a software engineering student passionate about creating  
+              innovative and perfomant web applications. I have worked on various 
+              projects.
+              
             </p>
-            <h3>Compétences techniques</h3>
+            <h3>Technical skills</h3>
             <div className="skills">
-              <span>Langage C </span>
+              <span> C </span>
               <span>Java</span>
               <span>Python</span>
               <span>C++</span>

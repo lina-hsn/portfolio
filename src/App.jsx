@@ -24,7 +24,7 @@ function App() {
         </section>
       </main>
       <footer>
-        <p>&copy;{new Date().getFullYear()} Mon Portfolio. Tous droits réservés.</p>
+        <p>&copy;{new Date().getFullYear()} My Portfolio. All rights reserved.</p>
       </footer>
     </div>
   );

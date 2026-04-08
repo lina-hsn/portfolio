@@ -19,12 +19,12 @@ const Projects = () => {
   return (
     <section className="projects-section">
       <div className="container">
-        <h2>Mes Projets</h2>
+        <h2>My Projects</h2>
         
         <div className="filters">
           <input
             type="text"
-            placeholder="Rechercher un projet..."
+            placeholder="Search for a project..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             className="search-input"
@@ -37,7 +37,7 @@ const Projects = () => {
                 onClick={() => setFilter(tech)}
                 className={`filter-btn ${filter === tech ? 'active' : ''}`}
               >
-                {tech === 'all' ? 'Tous' : tech}
+                {tech === 'all' ? 'All' : tech}
               </button>
             ))}
           </div>
